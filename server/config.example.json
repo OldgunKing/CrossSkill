@@ -1,0 +1,18 @@
+{
+  "skillsBasePath": "E:\\skills_house",
+  "sharedPath": "E:\\skills_house\\shared",
+  "knownAgents": [
+    {
+      "id": "shared",
+      "name": "Shared (Source)",
+      "skillsPath": "E:\\skills_house\\shared",
+      "isShared": true
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "skillsPath": "E:\\skills_house\\opencode",
+      "originalPath": "C:\\Users\\<username>\\.config\\opencode\\skills"
+    }
+  ]
+}

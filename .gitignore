@@ -1,0 +1,7 @@
+node_modules/
+client/node_modules/
+client/dist/
+server/logs/
+server/config.json
+!server/config.default.json
+*.log

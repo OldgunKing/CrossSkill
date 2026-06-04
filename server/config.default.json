@@ -1,0 +1,30 @@
+{
+  "skillsBasePath": "%USERPROFILE%\\skills_house",
+  "sharedPath": "%USERPROFILE%\\skills_house\\shared",
+  "knownAgents": [
+    {
+      "id": "shared",
+      "name": "Shared (Source)",
+      "skillsPath": "%USERPROFILE%\\skills_house\\shared",
+      "isShared": true
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "skillsPath": "%USERPROFILE%\\skills_house\\opencode",
+      "originalPath": "%USERPROFILE%\\.config\\opencode\\skills"
+    },
+    {
+      "id": "reasonix",
+      "name": "Reasonix",
+      "skillsPath": "%USERPROFILE%\\skills_house\\reasonix",
+      "originalPath": "%USERPROFILE%\\.reasonix\\skills"
+    },
+    {
+      "id": "omp",
+      "name": "Oh My Pi",
+      "skillsPath": "%USERPROFILE%\\skills_house\\omp",
+      "originalPath": "%USERPROFILE%\\.omp\\skills"
+    }
+  ]
+}
